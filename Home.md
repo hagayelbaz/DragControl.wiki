@@ -61,6 +61,7 @@ You can also check with a specific location on the screen containing controls
         private void button1_Click(object sender, EventArgs e)
         {
             movement = new Movment(button1);
+            movement.Speed = 2;
             movement.SetDiraction = Movment.Diraction.Down;
             movement.Start();
         }
